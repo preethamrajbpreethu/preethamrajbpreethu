@@ -2,7 +2,7 @@
 using namespace std;
 int main()
 {
-    int a,b;
+    int a=10, b=20;
     cout<<"Enter two numbers: ";
     cin>>a>>b;
     cout<<"The sum of "<<a<<" and "<<b<<" is: "<<a+b<<endl;
